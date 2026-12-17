@@ -1,0 +1,42 @@
+/* Fu Shan SeLu (啬庐妙翰) Zhili Calligraphic Font Family — V3.0 */
+@font-face {
+  font-family: 'SeLuZhiliKai';
+  src: url('../fonts/woff2/SeLuZhiliKai-Regular.woff2') format('woff2'),
+       url('../fonts/ttf/SeLuZhiliKai-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'SeLuZhiliKai';
+  src: url('../fonts/woff2/SeLuZhiliKai-Bold.woff2') format('woff2'),
+       url('../fonts/ttf/SeLuZhiliKai-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'SeLuKuangfang';
+  src: url('../fonts/woff2/SeLuKuangfang-Regular.woff2') format('woff2'),
+       url('../fonts/ttf/SeLuKuangfang-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'SeLuKuangfang';
+  src: url('../fonts/woff2/SeLuKuangfang-Display.woff2') format('woff2'),
+       url('../fonts/ttf/SeLuKuangfang-Display.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.selu-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-feature-settings: "vert" 1, "vpal" 1, "calt" 1;
+}
+.selu-zhili-max {
+  font-feature-settings: "ss01" 1, "calt" 1;
+}

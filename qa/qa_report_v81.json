@@ -1,0 +1,62 @@
+{
+  "SeLuZhiliKai-Regular": {
+    "total_glyphs": 11345,
+    "glyphs_cleaned": 206,
+    "specks_removed": 0,
+    "pinholes_removed": 211,
+    "y_clamped": 0,
+    "post_audit_empty_cjk": 0,
+    "post_audit_specks": 0,
+    "post_audit_pinholes": 0,
+    "post_audit_y_outliers": 0,
+    "vert_colon_yMax": 741,
+    "vert_semi_yMax": 741,
+    "ttf_mb": 13.31,
+    "woff2_mb": 6.2
+  },
+  "SeLuZhiliKai-Bold": {
+    "total_glyphs": 11345,
+    "glyphs_cleaned": 312,
+    "specks_removed": 6,
+    "pinholes_removed": 319,
+    "y_clamped": 0,
+    "post_audit_empty_cjk": 0,
+    "post_audit_specks": 0,
+    "post_audit_pinholes": 0,
+    "post_audit_y_outliers": 0,
+    "vert_colon_yMax": 745,
+    "vert_semi_yMax": 745,
+    "ttf_mb": 12.87,
+    "woff2_mb": 6.12
+  },
+  "SeLuKuangfang-Regular": {
+    "total_glyphs": 11345,
+    "glyphs_cleaned": 288,
+    "specks_removed": 0,
+    "pinholes_removed": 298,
+    "y_clamped": 0,
+    "post_audit_empty_cjk": 0,
+    "post_audit_specks": 0,
+    "post_audit_pinholes": 0,
+    "post_audit_y_outliers": 0,
+    "vert_colon_yMax": 741,
+    "vert_semi_yMax": 741,
+    "ttf_mb": 13.38,
+    "woff2_mb": 6.36
+  },
+  "SeLuKuangfang-Display": {
+    "total_glyphs": 11345,
+    "glyphs_cleaned": 460,
+    "specks_removed": 10,
+    "pinholes_removed": 493,
+    "y_clamped": 0,
+    "post_audit_empty_cjk": 0,
+    "post_audit_specks": 0,
+    "post_audit_pinholes": 0,
+    "post_audit_y_outliers": 0,
+    "vert_colon_yMax": 745,
+    "vert_semi_yMax": 745,
+    "ttf_mb": 13.49,
+    "woff2_mb": 6.56
+  }
+}
