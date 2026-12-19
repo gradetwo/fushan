@@ -50,3 +50,5 @@ python3 scripts/audit_glyphs.py
 ## 许可协议
 
 本字体家族汉字骨架衍生自 Make Me a Hanzi，遵循 **Arphic Public License (1999)**（详见 `LICENSE` 与 `NOTICE`）。拉丁字母与数字来自 DejaVu Serif（Bitstream Vera / Public Domain），中文毛笔标点为原创矢量绘制。
+
+> **协议一句话**：汉字 Arphic PL 1999，西文 DejaVu Serif（Bitstream Vera 条款）。嵌入 app 免授权，商用亦可，保留 LICENSE 与版权声明即可。改字体再分发，须同协议开放并注明改动。只用不改，你的 app 代码协议不受影响。
